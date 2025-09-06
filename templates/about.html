@@ -1,0 +1,218 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ translations['about_title'] }} - {{ translations['site_name'] }}{% endblock %}
+
+{% block content %}
+<!-- Page Banner -->
+<div class="hero-section hero" id="hero-about">
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="animate__animated animate__fadeInDown">{{ translations['about_title'] }}</h1>
+        </div>
+    </div>
+</div>
+
+<div class="wave-divider wave-divider-transparent">
+  <svg viewBox="0 20 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path fill="#B3E5FC" d="M0,50 C360,-30 1080,130 1440,50 L1440,100 L0,100 Z"></path>
+  </svg>
+</div>
+
+<!-- About Emilia Section -->
+<section class="section" id="about-emilia">
+    <div class="container">
+        <div class="section-title">
+            <h2>{{ translations['about_intro'] }}</h2>
+        </div>
+        
+        <!-- Pierwszy blok: zdjęcie po lewej, opis po prawej -->
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <div class="about-img about-img-shift animate__animated animate__fadeInLeft">
+                    <img src="{{ url_for('static', filename='images/Emilia.jpg') }}" alt="Emilia - Swimming Champion" class="img-fluid rounded">
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="about-content animate__animated animate__fadeInRight">
+                    <p class="lead">{{ translations['about_greeting'] }}<br>{{ translations['about_description1'] }}<br><br>{{ translations['about_description2'] }}<br><br>{{ translations['about_description3'] }}</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Drugi blok: tekst (osiągnięcia) po lewej, zdjęcie po prawej -->
+        <div class="row align-items-center">
+            <div class="col-lg-6 order-lg-2">
+                <div class="about-img about-img-shift animate__animated animate__fadeInLeft">
+                    <img src="{{ url_for('static', filename='images/Emilia-z-medalem.jpg') }}" alt="Emilia Achievements" class="img-fluid rounded">
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="about-content animate__animated animate__fadeInRight">
+                    <p class="lead">{{ translations['about_description4'] }}<br>{{ translations['about_description5'] }}<br><br>{{ translations['about_description6'] }}<br>{{ translations['about_description7'] }}<br><br>{{ translations['about_description8'] }}</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trzeci blok: zdjęcie po lewej, doświadczenie po prawej -->
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <div class="about-img about-img-shift animate__animated animate__fadeInLeft">
+                    <img src="{{ url_for('static', filename='images/Emilia-z-medalami.jpg') }}" alt="Emilia Teaching" class="img-fluid rounded">
+                </div>
+            </div>
+            <div class="col-lg-6 order-lg-1">
+                <div class="about-content animate__animated animate__fadeInRight">
+                    <h3>{{ translations['about_achievements'] }}</h3>
+                    <div class="row mt-4">
+                        <div class="col-md-6 mb-4">
+                            <div class="achievement-item">
+                                <h4 class="achievement-title">{{ translations['achievement1'] }}</h4>
+                                <p>{{ translations['achievement1_description'] }}</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 mb-4">
+                            <div class="achievement-item">
+                                <h4 class="achievement-title">{{ translations['achievement2'] }}</h4>
+                                <p>{{ translations['achievement2_description'] }}</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 mb-4">
+                            <div class="achievement-item">
+                                <h4 class="achievement-title">{{ translations['achievement3'] }}</h4>
+                                <p>{{ translations['achievement3_description'] }}</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 mb-4">
+                            <div class="achievement-item">
+                                <h4 class="achievement-title">{{ translations['achievement4'] }}</h4>
+                                <p>{{ translations['achievement4_description'] }}</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row align-items-center">
+            <div class="col-lg-6 order-lg-2">
+                <div class="about-img animate__animated animate__fadeInLeft">
+                    <img src="{{ url_for('static', filename='images/nauka-plywania-dziecko.jpg') }}" alt="Emilia Achievements" class="img-fluid rounded">
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="lead about-content animate__animated animate__fadeInRight">
+                    <h3>{{ translations['about_experience'] }}</h3>
+                    <p class="mt-3">{{ translations['teaching_experience_intro'] }}</p>
+                    <ul class="mt-3">
+                        <li>{{ translations['teaching_experience1'] }}</li>
+                        <li>{{ translations['teaching_experience2'] }}</li>
+                        <li>{{ translations['teaching_experience3'] }}</li>
+                        <li>{{ translations['teaching_experience4'] }}</li>
+                        <li>{{ translations['teaching_experience5'] }}</li>
+                        <li>{{ translations['teaching_experience6'] }}</li>
+                    </ul>
+
+                    <p class="mt-4">{{ translations['teaching_experience_outro'] }}.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Przycisk CTA -->
+        <div class="text-center mt-5">
+            <a href="{{ url_for('contact') }}" class="btn btn-primary btn-lg">
+                {{ translations['offer_cta'] }}
+            </a>
+        </div>
+    </div>
+</section>
+
+<div class="wave-divider wave-divider-light">
+  <svg viewBox="0 20 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path fill="#e3f2fd" d="M0,50 C360,-30 1080,130 1440,50 L1440,100 L0,100 Z"></path>
+  </svg>
+</div>
+
+<!-- Testimonials Section -->
+<section class="section bg-light-blue">
+    <div class="container">
+        <div class="section-title">
+            <h2>{{ translations['testimonials_title'] }}</h2>
+        </div>
+        
+        <div class="row">
+            <!-- Elfsight Google Reviews | Untitled Google Reviews -->
+            <script src="https://static.elfsight.com/platform/platform.js" async></script>
+            <div class="elfsight-app-c25504f5-3587-4742-bcdf-f32c82231dc0" data-elfsight-app-lazy></div>
+            <!-- <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="card-text">"My 6-year-old daughter was afraid of water, but after just a few lessons with Emilia, she gained confidence and now loves swimming. Emilia is patient, kind, and incredibly skilled at teaching."</p>
+                        <p class="card-text text-end fst-italic">- Anna K.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="card-text">"As an adult who never learned to swim properly, I was hesitant to take lessons. Emilia made me feel comfortable and within weeks, I was swimming with proper technique. Highly recommend!"</p>
+                        <p class="card-text text-end fst-italic">- Piotr M.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="card-text">"My son has been training with Emilia for his swimming competitions. Her expertise as a former champion is invaluable. She knows exactly how to improve technique and performance."</p>
+                        <p class="card-text text-end fst-italic">- Tomasz W.</p>
+                    </div>
+                </div>
+            </div> -->
+        </div>
+    </div>
+</section>
+
+<div class="wave-divider wave-divider-dark">
+  <svg viewBox="0 20 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path fill="#B3E5FC" d="M0,50 C360,-30 1080,130 1440,50 L1440,100 L0,100 Z"></path>
+  </svg>
+</div>
+
+<!-- CTA Section -->
+<section class="booking-section section" id="booking-section-about">
+    <div class="container">
+        <div class="booking-content">
+            <h2>{{ translations['booking_title'] }}</h2>
+            <p>{{ translations['booking_desc'] }}</p>
+            <a href="{{ url_for('contact') }}" class="btn booking-btn">
+                <i class="far fa-calendar-check me-2"></i>{{ translations['booking_cta'] }}
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}

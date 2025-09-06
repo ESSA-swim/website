@@ -1,0 +1,264 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ translations['pricing_title'] }} - {{ translations['site_name'] }}{% endblock %}
+
+{% block content %}
+<!-- Page Banner -->
+<div class="hero-section hero" id="hero-pricing">
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="animate__animated animate__fadeInDown">{{ translations['pricing_title'] }}</h1>
+        </div>
+    </div>
+</div>
+
+<div class="wave-divider wave-divider-transparent">
+  <svg viewBox="0 20 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path fill="#B3E5FC" d="M0,50 C360,-30 1080,130 1440,50 L1440,100 L0,100 Z"></path>
+  </svg>
+</div>
+
+<!-- Pricing Section -->
+<section class="section">
+    <div class="container">
+        <div class="section-title">
+            <h2>{{ translations['pricing_title'] }}</h2>
+        </div>
+        <div class="row">
+            <div class="col-md-6 mb-5 pricing-location-inflancka">
+                <h3 class="mb-4 text-center">ul. Inflancka 8</h3>
+                <h4 class="mb-3">{{ translations['basic_prices'] }}</h4>
+
+                <div class="table-responsive">
+                    <table class="pricing-table">
+                        <thead>
+                            <tr>
+                                <th>{{ translations['pricing_time'] }}</th>
+                                <th style="width: 100px">{{ translations['pricing_1_person'] }}</th>
+                                <th>{{ translations['pricing_2_persons'] }}</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>{{ translations['pricing_30min'] }}</td>
+                                <td>140 zł</td>
+                                <td>260 zł (130 zł/{{ translations['person'] }})</td>
+                            </tr>
+                            <tr>
+                                <td>{{ translations['pricing_45min'] }}</td>
+                                <td>170 zł</td>
+                                <td>320 zł (160 zł/{{ translations['person'] }})</td>
+                            </tr>
+                            <tr>
+                                <td>{{ translations['pricing_60min'] }}</td>
+                                <td>200 zł</td>
+                                <td>380 zł (190 zł/{{ translations['person'] }})</td>
+                            </tr>
+                        </tbody>
+                    </table>
+            </div>
+
+ <h4 class="mb-3 mt-5">{{ translations['pricing_packages_5'] }}</h4>
+ <div class="table-responsive">
+    <table class="pricing-table">
+                            <tr>
+                                <th>{{ translations['pricing_time'] }}</th>
+                                <th>{{ translations['pricing_5_lessons_1_person'] }}</th>
+                                <th>{{ translations['pricing_5_lessons_2_persons'] }}</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>{{ translations['pricing_30min'] }}</td>
+                                <td>700 zł (5x140 zł)</td>
+                                <td>1300 zł (5x260 zł)</td>
+                            </tr>
+                            <tr>
+                                <td>{{ translations['pricing_45min'] }}</td>
+                                <td>850 zł (5x170 zł)</td>
+                                <td>1600 zł (5x320 zł)</td>
+                            </tr>
+                            <tr>
+                                <td>{{ translations['pricing_60min'] }}</td>
+                                <td>1250 zł (5x250 zł)</td>
+                                <td>1900 zł (5x380 zł)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+ </div>
+
+ <h4 class="mb-3 mt-5">{{ translations['pricing_packages_10'] }}</h4>
+ <div class="table-responsive">
+    <table class="pricing-table">
+                        <thead>
+                            <tr>
+                                <th>{{ translations['pricing_time'] }}</th>
+                                <th>{{ translations['pricing_10_lessons_1_person'] }}</th>
+                                <th>{{ translations['pricing_10_lessons_2_persons'] }}</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>{{ translations['pricing_30min'] }}</td>
+                                <td>1400 zł (10x140 zł)</td>
+                                <td>2600 zł (10x260 zł)</td>
+                            </tr>
+                            <tr>
+                                <td>{{ translations['pricing_45min'] }}</td>
+                                <td>1700 zł (10x170 zł)</td>
+                                <td>3200 zł (10x320 zł)</td>
+                            </tr>
+                            <tr>
+                                <td>{{ translations['pricing_60min'] }}</td>
+                                <td>2500 zł (10x250 zł)</td>
+                                <td>3800 zł (10x380 zł)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+    </div>
+ </div>
+
+ <div class="col-md-6 mb-5 pricing-location-trojdena">
+    <h3 class="mb-4 text-center">ul. Księcia Trojdena 2C</h3>
+    <h4 class="mb-3">{{ translations['basic_prices'] }}</h4>
+    <div class="table-responsive">
+                    <table class="pricing-table">
+                        <thead>
+                            <tr>
+                                <th>{{ translations['pricing_time'] }}</th>
+                                <th style="width: 100px">{{ translations['pricing_1_person'] }}</th>
+                                <th>{{ translations['pricing_2_persons'] }}</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>{{ translations['pricing_30min'] }}</td>
+                                <td>160 zł</td>
+                                <td>300 zł (150 zł/{{ translations['person'] }})</td>
+                            </tr>
+                            <tr>
+                                <td>{{ translations['pricing_45min'] }}</td>
+                                <td>190 zł</td>
+                                <td>360 zł (180 zł/{{ translations['person'] }})</td>
+                            </tr>
+                            <tr>
+                                <td>{{ translations['pricing_60min'] }}</td>
+                                <td>220 zł</td>
+                                <td>420 zł (210 zł/{{ translations['person'] }})</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+        <h4 class="mb-3 mt-5">{{ translations['pricing_packages_5'] }}</h4>
+                <div class="table-responsive">
+                    <table class="pricing-table">
+                            <tr>
+                                <th>{{ translations['pricing_time'] }}</th>
+                                <th>{{ translations['pricing_5_lessons_1_person'] }}</th>
+                                <th>{{ translations['pricing_5_lessons_2_persons'] }}</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>{{ translations['pricing_30min'] }}</td>
+                                <td>800 zł (5x160 zł)</td>
+                                <td>1500 zł (5x300 zł)</td>
+                            </tr>
+                            <tr>
+                                <td>{{ translations['pricing_45min'] }}</td>
+                                <td>950 zł (5x190 zł)</td>
+                                <td>1800 zł (5x360 zł)</td>
+                            </tr>
+                            <tr>
+                                <td>{{ translations['pricing_60min'] }}</td>
+                                <td>1100 zł (5x220 zł)</td>
+                                <td>2100 zł (5x420 zł)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+        </div>
+
+        <h4 class="mb-3 mt-5">{{ translations['pricing_packages_10'] }}</h4>
+        <div class="table-responsive">
+            <table class="pricing-table">
+                        <thead>
+                            <tr>
+                                <th>{{ translations['pricing_time'] }}</th>
+                                <th>{{ translations['pricing_10_lessons_1_person'] }}</th>
+                                <th>{{ translations['pricing_10_lessons_2_persons'] }}</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>{{ translations['pricing_30min'] }}</td>
+                                <td>1600 zł (10x160 zł)</td>
+                                <td>3000 zł (10x300 zł)</td>
+                            </tr>
+                            <tr>
+                                <td>{{ translations['pricing_45min'] }}</td>
+                                <td>2900 zł (10x190 zł)</td>
+                                <td>3600 zł (10x360 zł)</td>
+                            </tr>
+                            <tr>
+                                <td>{{ translations['pricing_60min'] }}</td>
+                                <td>2200 zł (10x220 zł)</td>
+                                <td>4200 zł (10x420 zł)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+    </div>
+    <p class="pricing-note mt-4">
+        <i class="fas fa-info-circle me-2"></i> {{ translations['pricing_info'] }}
+    </p>
+</section>
+
+<div class="wave-divider wave-divider-light">
+  <svg viewBox="0 20 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path fill="#e3f2fd" d="M0,50 C360,-30 1080,130 1440,50 L1440,100 L0,100 Z"></path>
+  </svg>
+</div>
+
+<!-- Payment Details Section -->
+<section class="section payment-section">
+  <div class="container">
+    <div class="section-title">
+      <h2>{{ translations['payment_details_title'] }}</h2>
+    </div>
+
+    <div class="payment-box">
+      <p><strong>{{ translations['payment_details_heading'] }}</strong></p>
+      <p>Bizera Spółka z o. o.<br>
+         ul. Rusiecka 8A, 03-698 Warszawa</p>
+
+      <p><strong>{{ translations['bank_account'] }}</strong><br>
+         56 1050 1025 1000 0090 8525 1396<br>
+         ING Bank Śląski</p>
+      <div class="cash-payment-note mt-4">
+        <i class="fas fa-info-circle me-2"></i>{{ translations['payment_info'] }}
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wave-divider wave-divider-dark">
+  <svg viewBox="0 20 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path fill="#B3E5FC" d="M0,50 C360,-30 1080,130 1440,50 L1440,100 L0,100 Z"></path>
+  </svg>
+</div>
+
+<!-- CTA Section -->
+<section class="booking-section section" id="booking-section-pricing">
+    <div class="container">
+        <div class="booking-content">
+            <h2>{{ translations['booking_title'] }}</h2>
+            <p>{{ translations['booking_desc'] }}</p>
+            <a href="{{ url_for('contact') }}" class="btn booking-btn">
+                <i class="far fa-calendar-check me-2"></i>{{ translations['booking_cta'] }}
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,320 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ translations['site_name'] }} - {{ translations['site_subtitle'] }}{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section" id="home">
+    <div class="container">
+        <div class="row align-items-center min-vh-100">
+            <div class="col-md-6">
+                <h1 class="animate__animated animate__fadeInDown">{{ translations['hero_headline'] }}</h1>
+                <p class="animate__animated animate__fadeIn animate__delay-1s">{{ translations['site_subtitle'] }}</p>
+                <a href="{{ url_for('contact') }}" class="btn hero-btn animate__animated animate__fadeInUp animate__delay-1s">
+                    <i class="fas fa-swimming-pool me-2"></i>{{ translations['hero_cta'] }}
+                </a>
+            </div>
+            <div class="col-md-6 d-none d-md-block">
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="wave-divider wave-divider-transparent">
+    <svg viewBox="0 20 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path fill="#B3E5FC" d="M0,50 C360,-30 1080,130 1440,50 L1440,100 L0,100 Z"></path>
+    </svg>
+</div>
+
+<!-- What We Offer Section -->
+<section class="section" id="offer">
+    <div class="container">
+        <div class="section-title">
+            <h2>{{ translations['offer_title'] }}</h2>
+        </div>
+        
+        <div class="row">
+            <div class="col-xl-3 col-md-6 col-sm-6 col-6">
+                <div class="offer-item animate__animated animate__fadeInUp">
+                    <div class="offer-icon">
+                        <i class="fas fa-swimmer"></i>
+                    </div>
+                    <h3 class="offer-title">{{ translations['offer_1'] }}</h3>
+                </div>
+            </div>
+            
+            <div class="col-xl-3 col-md-6 col-sm-6 col-6">
+                <div class="offer-item animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+                    <div class="offer-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3 class="offer-title">{{ translations['offer_2'] }}</h3>
+                </div>
+            </div>
+            
+            <div class="col-xl-3 col-md-6 col-sm-6 col-6">
+                <div class="offer-item animate__animated animate__fadeInUp" data-wow-delay="0.4s">
+                    <div class="offer-icon">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <h3 class="offer-title">{{ translations['offer_3'] }}</h3>
+                </div>
+            </div>
+            
+            <div class="col-xl-3 col-md-6 col-sm-6 col-6">
+                <div class="offer-item animate__animated animate__fadeInUp" data-wow-delay="0.6s">
+                    <div class="offer-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3 class="offer-title">{{ translations['offer_4'] }}</h3>
+                </div>
+            </div>
+            
+            <div class="col-xl-3 col-md-6 col-sm-6 col-6">
+                <div class="offer-item animate__animated animate__fadeInUp" data-wow-delay="0.8s">
+                    <div class="offer-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3 class="offer-title">{{ translations['offer_5'] }}</h3>
+                </div>
+            </div>
+            
+            <div class="col-xl-3 col-md-6 col-sm-6 col-6">
+                <div class="offer-item animate__animated animate__fadeInUp" data-wow-delay="1s">
+                    <div class="offer-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="offer-title">{{ translations['offer_6'] }}</h3>
+                </div>
+            </div>
+            <div class="col-xl-3 col-md-6 col-sm-6 col-6">
+                <div class="offer-item animate__animated animate__fadeInUp" data-wow-delay="1s">
+                    <div class="offer-icon">
+                        <i class="fas fa-fish"></i>
+                    </div>
+                    <h3 class="offer-title">{{ translations['offer_7'] }}</h3>
+                </div>
+            </div>
+            <div class="col-xl-3 col-md-6 col-sm-6 col-6">
+                <div class="offer-item animate__animated animate__fadeInUp" data-wow-delay="1s">
+                    <div class="offer-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3 class="offer-title">{{ translations['offer_8'] }}</h3>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-5">
+            <a href="{{ url_for('contact') }}" class="btn btn-primary btn-lg">
+                {{ translations['offer_cta'] }}
+            </a>
+        </div>
+    </div>
+</section>
+
+<div class="wave-divider wave-divider-light">
+  <svg viewBox="0 20 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path fill="#e3f2fd" d="M0,50 C360,-30 1080,130 1440,50 L1440,100 L0,100 Z"></path>
+  </svg>
+</div>
+
+<!-- About School Section -->
+<section class="section" id="about-school">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <div class="about-school-img animate__animated animate__fadeInLeft">
+                    <img src="{{ url_for('static', filename='images/Emilia_cropped.jpg') }}" alt="ESSA Swim School" class="img-fluid rounded">
+                </div>
+            </div>
+            
+            <div class="col-lg-6">
+                <div class="about-school-content animate__animated animate__fadeInRight">
+                    <div class="section-title text-start">
+                        <h2>{{ translations['about_school_title'] }}</h2>
+                    </div>
+                    <p>{{ translations['about_school_text'] }}</p>
+                    
+                    <div class="about-guarantee">
+                        <h4>{{ translations['about_school_guarantee'] }}</h4>
+                        <div class="guarantee-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>{{ translations['about_school_point_1'] }}</span>
+                        </div>
+                        <div class="guarantee-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>{{ translations['about_school_point_2'] }}</span>
+                        </div>
+                        <div class="guarantee-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>{{ translations['about_school_point_3'] }}</span>
+                        </div>
+                    </div>
+                    
+                    <a href="{{ url_for('contact') }}" class="btn btn-primary mt-4">
+                        {{ translations['about_school_cta'] }}
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="wave-divider wave-divider-dark">
+  <svg viewBox="0 20 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path fill="#B3E5FC" d="M0,50 C360,-30 1080,130 1440,50 L1440,100 L0,100 Z"></path>
+  </svg>
+</div>
+
+<!-- Testimonials Section -->
+<section class="section">
+    <div class="container">
+        <div class="section-title">
+            <h2>{{ translations['testimonials_title'] }}</h2>
+        </div>
+        
+        <div class="row">
+            <!-- Elfsight Google Reviews | Untitled Google Reviews -->
+            <script src="https://static.elfsight.com/platform/platform.js" async></script>
+            <div class="elfsight-app-c25504f5-3587-4742-bcdf-f32c82231dc0" data-elfsight-app-lazy></div>
+        </div>
+    </div>
+</section>
+
+<div class="wave-divider wave-divider-light">
+  <svg viewBox="0 20 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path fill="#e3f2fd" d="M0,50 C360,-30 1080,130 1440,50 L1440,100 L0,100 Z"></path>
+  </svg>
+</div>
+
+<!-- FAQ Section -->
+<section class="section bg-light-blue">
+    <div class="container">
+        <div class="section-title">
+            <h2>{{ translations['faq-title'] }}</h2>
+        </div>
+        
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingOne">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                {{ translations['faq-question-1'] }}
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                {{ translations['faq-answer-1'] }}
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingTwo">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                {{ translations['faq-question-2'] }}
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                {{ translations['faq-answer-2'] }}
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingThree">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                {{ translations['faq-question-3'] }}
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                {{ translations['faq-answer-3'] }}
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingFive">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                                {{ translations['faq-question-4'] }}
+                            </button>
+                        </h2>
+                        <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                {{ translations['faq-answer-4'] }}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="wave-divider wave-divider-dark">
+  <svg viewBox="0 20 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path fill="#B3E5FC" d="M0,50 C360,-30 1080,130 1440,50 L1440,100 L0,100 Z"></path>
+  </svg>
+</div>
+
+<!-- Locations Section -->
+<section class="locations-section section" id="locations">
+    <div class="container">
+        <div class="section-title">
+            <h2>{{ translations['locations_title'] }}</h2>
+        </div>
+        <div class="row locations-row">
+            <div class="col-lg-6 mb-4">
+                <div class="location-card animate__animated animate__fadeInUp">
+                    <div class="location-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2443.6789!2d21.0122!3d52.2364!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471ecc8c5b1a5555%3A0x1234567890abcdef!2sInflancka%208%2C%2000-189%20Warszawa!5e0!3m2!1sen!2spl!4v1234567890" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="location-content text-center">
+                        <h5 class="location-title mt-2">{{ translations['location_1'] }}</h5>
+                        <p class="location-address mb-0">{{ translations['location_1_address'] }}</p>
+                        <a href="https://sport.um.warszawa.pl/waw/aktywna-warszawa/osrodek-inflancka" class="btn btn-sm btn-outline-primary mt-3" target="_blank">{{ translations['location_1_more'] }}</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6 mb-4">
+                <div class="location-card animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+                    <div class="location-map">
+                         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2443.227197304366!2d20.9788302!3d52.2058496!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471eccb64256a8d7%3A0xe80c388bac9a503b!2sCentrum%20Sportowo-Rehabilitacyjne%20WUM!5e0!3m2!1spl!2spl!4v1719671425000!5m2!1spl!2spl" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                     <div class="location-content text-center">
+                        <h5 class="location-title mt-2">{{ translations['location_2'] }}</h5>
+                        <p class="location-address mb-0">{{ translations['location_2_address'] }}</p>
+                        <a href="https://csr.wum.edu.pl/" class="btn btn-sm btn-outline-primary mt-3" target="_blank">{{ translations['location_2_more'] }}</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="wave-divider wave-divider-light">
+  <svg viewBox="0 20 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path fill="#e3f2fd" d="M0,50 C360,-30 1080,130 1440,50 L1440,100 L0,100 Z"></path>
+  </svg>
+</div>
+
+
+<!-- Booking Section -->
+<section class="booking-section section bg-light-blue" id="booking-section-home">
+    <div class="container">
+        <div class="booking-content">
+            <h2>{{ translations['booking_title'] }}</h2>
+            <p>{{ translations['booking_desc'] }}</p>
+            <a href="{{ url_for('contact') }}" class="btn booking-btn">
+                <i class="far fa-calendar-check me-2"></i>{{ translations['booking_cta'] }}
+            </a>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
